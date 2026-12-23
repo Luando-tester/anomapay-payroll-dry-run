@@ -1,0 +1,1 @@
+{"name":"anomapay-payroll-dry-run","type":"module","scripts":{"test":"node --test tests/core.test.mjs"}}
